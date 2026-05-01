@@ -1,0 +1,2186 @@
+
+[House Hearing, 118 Congress]
+[From the U.S. Government Publishing Office]
+
+
+
+         SEC ENFORCEMENT: BALANCING DETERRENCE WITH DUE PROCESS
+
+=======================================================================
+
+
+
+
+                                HEARING
+
+                               before the
+
+                    SUBCOMMITTEE ON CAPITAL MARKETS
+
+                                 of the
+
+                    COMMITTEE ON FINANCIAL SERVICES
+
+                     U.S. HOUSE OF REPRESENTATIVES
+
+                             SECOND SESSION
+                               __________
+
+                              MAY 7, 2024
+                               __________
+
+                           Serial No. 118-90
+
+       Printed for the use of the Committee on Financial Services
+
+
+
+
+
+               [GRAPHIC(S) NOT AVAILABLE IN TIFF FORMAT]  
+
+
+
+
+
+                            www.govinfo.gov 
+                    
+                    
+                                ______
+                                
+                  U.S. GOVERNMENT PUBLISHING OFFICE 
+
+56-462 PDF                WASHINGTON : 2026                      
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    
+                    
+                    
+                    
+                 HOUSE COMMITTEE ON FINANCIAL SERVICES
+
+               PATRICK McHENRY, North Carolina, Chairman
+
+FRENCH HILL, Arkansas, Vice          MAXINE WATERS, California, Ranking 
+  Chairman                             Member
+FRANK D. LUCAS, Oklahoma             SYLVIA R. GARCIA, Texas, Vice 
+PETE SESSIONS, Texas                   Ranking Member
+BILL POSEY, Florida                  NYDIA M. VELAZQUEZ, New York
+BLAINE LUETKEMEYER, Missouri         BRAD SHERMAN, California
+BILL HUIZENGA, Michigan              GREGORY W. MEEKS, New York
+ANN WAGNER, Missouri                 DAVID SCOTT, Georgia
+ANDY BARR, Kentucky                  STEPHEN F. LYNCH, Massachusetts
+ROGER WILLIAMS, Texas                AL GREEN, Texas
+TOM EMMER, Minnesota                 EMANUEL CLEAVER, Missouri
+BARRY LOUDERMILK, Georgia            JAMES A. HIMES, Connecticut
+ALEXANDER X. MOONEY, West Virginia   BILL FOSTER, Illinois
+WARREN DAVIDSON, Ohio                JOYCE BEATTY, Ohio
+JOHN W. ROSE, Tennessee              JUAN VARGAS, California
+BRYAN STEIL, Wisconsin               JOSH GOTTHEIMER, New Jersey
+WILLIAM R. TIMMONS, IV, South        VICENTE GONZALEZ, Texas
+  Carolina                           SEAN CASTEN, Illinois
+RALPH NORMAN, South Carolina         AYANNA PRESSLEY, Massachusetts
+DANIEL MEUSER, Pennsylvania          STEVEN HORSFORD, Nevada
+SCOTT FITZGERALD, Wisconsin          RASHIDA TLAIB, Michigan
+ANDREW R. GARBARINO, New York        RITCHIE TORRES, New York
+YOUNG KIM, California                NIKEMA WILLIAMS, Georgia
+BYRON DONALDS, Florida               WILEY NICKEL, North Carolina
+MIKE FLOOD, Nebraska                 BRITTANY PETTERSEN, Colorado
+MICHAEL LAWLER, New York
+ZACHARY NUNN, Iowa
+MONICA DE LA CRUZ, Texas
+ERIN HOUCHIN, Indiana
+ANDREW OGLES, Tennessee
+
+                    Matthew Hoffmann, Staff Director
+
+                                 ------                                
+
+                    SUBCOMMITTEE ON CAPITAL MARKETS
+
+                    ANN WAGNER, Missouri, Chairwoman 
+
+ANDREW R. GARBARINO, New York, Vice  BRAD SHERMAN, California, Ranking 
+  Chairman                             Member
+FRANK D. LUCAS, Oklahoma             SEAN CASTEN, Illinois, Vice 
+PETE SESSIONS, Texas                   Ranking Member
+BILL HUIZENGA, Michigan              GREGORY W. MEEKS, New York
+FRENCH HILL, Arkansas                DAVID SCOTT, Georgia
+TOM EMMER, Minnesota                 JUAN VARGAS, California
+ALEXANDER X. MOONEY, West Virginia   JOSH GOTTHEIMER, New Jersey
+BRYAN STEIL, Wisconsin               VICENTE GONZALEZ, Texas
+DANIEL MEUSER, Pennsylvania          WILEY NICKEL, North Carolina
+MICHAEL LAWLER, New York             STEPHEN F. LYNCH, Massachusetts
+ZACHARY NUNN, Iowa                   EMANUEL CLEAVER, Missouri
+ERIN HOUCHIN, Indiana 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                         C  O  N  T  E  N  T  S
+
+                               ----------                              
+
+                          Tuesday, May 7, 2024 
+                          
+                           OPENING STATEMENTS
+
+                                                                   Page
+Hon. Ann Wagner, Chairwoman of the Subcommittee on Capital 
+  Markets, a U.S. Representative from Missouri...................     1
+Hon. Brad Sherman, Ranking Member of the Subcommittee on Capital 
+  Markets, a U.S. Representative from California.................     3
+
+                               STATEMENTS
+
+Hon. Maxine Waters, Ranking Member of the Financial Services 
+  Committee, a U.S. Representative from California...............    67
+
+                               WITNESSES
+
+Professor Paul Eckert, Professor of the Practice of Law, College 
+  of William & Mary Law School...................................     4
+    Prepared Statement...........................................     6
+Mr. Nick Morgan, President and Founder, Investor Choice Advocates 
+  Network........................................................    22
+    Prepared Statement...........................................    24
+Mr. Andrew Vollmer, Senior Affiliated Scholar at the Mercatus 
+  Center and Former SEC Deputy General Counsel...................    35
+    Prepared Statement...........................................    37
+Mr. Reed Stark, President, John Reed Stark Consulting............    48
+    Prepared Statement...........................................    50
+
+                                APPENDIX
+
+              ADDITIONAL MATERIAL SUBMITTED FOR THE RECORD
+
+Hon Brad Sherman:
+    Sec's Gensler Turns Tide Against Crypto In Courts............    92
+Hon. Bill Huizenga:
+    SEC's Office of Inspector General letter.....................    96
+Hon. Zachary Nunn:
+    Court Losses are Piling up in Crypto.........................    98
+
+                 RESPONSES TO QUESTIONS FOR THE RECORD
+
+Written responses to questions for the record from Representative 
+  Maxine Waters
+    Professor Paul Eckert........................................   103
+    Mr. Nick Morgan..............................................   106
+    Mr. Andrew Vollmer...........................................   112
+
+                              LEGISLATION
+
+H.R. 6695, the Due Process Restoration Act of 2023, to authorize 
+  private parties to compel the Securities and Exchange 
+  Commission to seek sanctions by filing civil actions, and for 
+  other purposes.................................................   114
+H.R. --------, to clarify what constitutes a violation of the 
+  federal securities laws for purposes of determining penalty 
+  amounts........................................................   117
+H.R. --------, to clarify the Securities and Exchange Act of 1934 
+  with respect to civil money penalties and the authority to seek 
+  disgorgement...................................................   123
+H.R. --------, to repeal the policy of the Securities and 
+  Exchange Commission set forth in 17 C.F.R.of 202.5(e)..........   126
+H.R. --------, to clarify that, like with actions brought under 
+  the Securities Exchange Act of 1934, certain actions filed 
+  under the Securities Act of 1933 are required to be heard in 
+  federal court..................................................   127
+H.R. --------, to codify the process to obtain waivers from 
+  certain disqualifications under the federal securities laws....   129
+H.J.Res. --------, providing for congressional disapproval under 
+  chapter 8 of title 5, United States Code, of the rule submitted 
+  by the Securities and Exchange Commission relating to Reporting 
+  of Securities Loans............................................   135
+H.J.Res. --------, providing for congressional disapproval under 
+  chapter 8 of title 5, United States Code, of the rule submitted 
+  by the Securities and Exchange Commission relating to Short 
+  Position and Short Activity Reporting by Institutional 
+  Investment Managers............................................   136
+H.J.Res. --------, providing for congressional disapproval under 
+  chapter 8 of title 5, United States Code, of the rule submitted 
+  by the Securities and Exchange Commission relating to Further 
+  Definition of `As a Part of a Regular Business' in the 
+  Definition of Dealer and Government Securities Dealer in 
+  Connection With Certain Liquidity Providers....................   138
+H.J.Res. --------, providing for congressional disapproval under 
+  chapter 8 of title 5, United States Code, of the rule submitted 
+  by the Securities and Exchange Commission relating to Form PF; 
+  Reporting Requirements for All Filers and Large Hedge Fund 
+  Advisers.......................................................   140
+
+ 
+         SEC ENFORCEMENT: BALANCING DETERRENCE WITH DUE PROCESS
+
+                              ----------                              
+
+                          Tuesday, May 7, 2024
+
+             U.S. House of Representatives,
+                   Subcommittee on Capital Markets,
+                           Committee on Financial Services,
+                                                    Washington, DC.
+
+    The subcommittee met, pursuant to notice, at 10:04 a.m., in 
+room 2128, Rayburn House Office Building, Hon. Ann Wagner 
+[chairwoman of the subcommittee] presiding.
+    Present: Representatives Wagner, Lucas, Waters, Sessions, 
+Huizenga, Hill, Steil, Meuser, Lawler, Nunn, Houchin, Sherman, 
+Scott, Vargas, Gonzalez, Casten, Nickel, and Lynch.
+    Chairwoman Wagner. The Subcommittee on Capital Markets will 
+come to order. Without objection, the chair is authorized to 
+declare a recess of the committee at any time.
+    This hearing is entitled, ``SEC Enforcement: Balancing 
+Deterrence With Due Process.'' Without objection all members 
+will have 5 legislative days within which to submit extraneous 
+materials to the chair for inclusion in the record. I now 
+recognize myself for 5 minutes to give an opening statement.
+
+    OPENING STATEMENT OF HON. ANN WAGNER, CHAIRWOMAN OF THE 
+  SUBCOMMITTEE ON CAPITAL MARKETS, A U.S. REPRESENTATIVE FROM 
+                            MISSOURI
+
+    I would like to thank you all for joining us this morning. 
+During today's hearing, we will examine ways to improve the 
+Security and Exchange Commission's, the SEC's enforcement 
+function, which must strike the right balance between deterring 
+and punishing securities fraud, preserving due process rights, 
+and protecting the interest of those who rely on our markets to 
+invest and save for their retirement.
+    To ensure that our markets remain the envy of the world, it 
+is critical that the enforcement division gets this balance 
+right. Since 1972, the division has been responsible for 
+investigating and prosecuting violations of the Federal 
+securities laws, both in Federal court and in proceedings 
+before administrative law judges. Its efforts to deter and 
+punish wrongdoing are designed to help the commission protect 
+investors and maintain fair, orderly, and efficient markets.
+    The same efforts should instill confidence in our markets 
+and encourage everyday Americans to safely invest and save for 
+their retirement. Our capital markets benefit from an 
+enforcement division that is equipped with the tools to detect, 
+punish, and prevent fraud, but the division's current trend of 
+regulation by enforcement harms market participants, 
+specifically, by implementing policy changes that are not 
+subject to the Administrative Procedure's Act notice and 
+comment requirements.
+    We will also explore how proceedings before administrative 
+law judges may infringe on due process rights and how the 
+division's gag rule may restrict free speech. I want to be 
+clear, our goal is not to restrict access to important 
+investigative tools. Instead, our goal is to protect the due 
+process rights of all market participants, increase 
+accountability, and transparency, and enhance public trust.
+    Under Chair Gensler's heavy-handed leadership at the SEC, 
+these goals are now as important as they have ever been in the 
+agency's roughly 90-year history. Even the SEC's own director 
+of enforcement has recognized their importance.
+    In his speech before the New York City Bar Association at 
+the Compliance Institute last year, Director Grewall conceded 
+that, and I quote, ``Public trust in our institutions is 
+faltering.''
+    Based on the commission's recent actions, however, the 
+public's trust in the SEC will decline further if the problems 
+we highlight today are not addressed.
+    For example, public trust in the SEC will only decline when 
+its employees are sanctioned and forced to resign for their, 
+quote, ``gross abuse of power,'' as they were the recent case 
+against the crypto platform known as DEBT Box. During that 
+case, SEC attorneys made false statements and 
+misrepresentations against defendants in court. These actions 
+are extremely concerning to members of this committee, who 
+recognize that cases should never be handled in such an 
+unethical and unprofessional manner.
+    Likewise, public trust in the SEC will only decline when 
+its staff pursuit, quote, shadow trading enforcement actions or 
+engage in off-channel communications sweeps that consider each 
+of a company's unarchived Whatsapp messages as a separate 
+violation of the securities law.
+    Finally, public trust will falter and decline when market 
+participants cannot share truthful information to their 
+settlements or related to their settlements, or when SEC staff 
+act as both the prosecutor and the judge in cases seeking 
+millions of dollars in penalties.
+    The areas we intend to focus on today involve matters of 
+fairness, transparency, accountability, and trust. Every member 
+of this committee should be concerned when market participants 
+lose confidence in their regulators, especially when that 
+regulator's job is to instill faith in our markets. I would 
+like to thank, again, our witnesses for their testimony, and I 
+look forward to our discussion here today.
+    The chair now recognizes the ranking member of the 
+Subcommittee on Capital Markets, the gentleman from California, 
+Mr. Sherman for 4 minutes for an opening statement.
+
+ OPENING STATEMENT OF HON. BRAD SHERMAN, RANKING MEMBER OF THE 
+  SUBCOMMITTEE ON CAPITAL MARKETS, A U.S. REPRESENTATIVE FROM 
+                           CALIFORNIA
+
+    Mr. Sherman. Next week is law enforcement week, and we will 
+honor those who fight for crime in the streets. It is entirely 
+appropriate that we have this subcommittee hearing to honor 
+those who fight crime in the streets. There were two SEC 
+lawyers who acted wrongfully in the DEBT Box case. They have 
+been fired, and I think that sets an example that will assure 
+that other SEC lawyers do not act similarly.
+    A disproportionate of the SEC's enforcement actions are 
+against the cryptocurrency industry. That is not a coincidence. 
+As I said when Sam Bankman-Fried was indicted, the 
+cryptocurrency industry will tell us that Sam Bankman-Fried is 
+a single snake in a garden of crypto eden, when, in fact, 
+crypto is a garden of snakes. Recent SEC actions illustrate 
+that. Oh, without objection, I would like to enter in the 
+record this article in Politico, ``SEC's Gensler Turns Tide 
+Against Crypto in Courts.''
+
+    [The information referred to can be found in the appendix.] 
+
+    In particular, the SEC has gone after the crypto exchanges. 
+We had a hearing on this a little less than 2 years ago. I was 
+sitting in that seat over there, and I hammered home the fact 
+that it is not enough to go after the crypto; you have to go 
+after the illegal securities exchanges; and the SEC has begun 
+to do just that.
+    I would like to see Americans invest in the stock of 
+companies that create a product or service for American 
+consumers rather than this femoral effort to create a currency 
+that would rival the dollar or other national currencies.
+    The SEC has a $2.1 billion; 676 million of that is on 
+enforcement. The SEC's Enforcement Division secured almost $5 
+billion and of that 3.4 billion went back to investors, and a 
+billion and a half or so went to the government, but the 
+purpose of SEC's enforcement action is not to secure fines or 
+even restitution. The main purpose is to deter action and for 
+everyone who is caught, there are dozens who thought of doing 
+something wrongful and then thought better of it.
+    Now I would prefer that the SEC issue comprehensive 
+regulation so that everybody knows what the law is in every 
+instance. The main opposition of that comes from the crypto 
+industry, which has fought tooth and nail in any meaningful 
+regulation in an effort to give itself just a patina of 
+regulation.
+    The SEC fought to, by Congress, be given absolute and clear 
+jurisdiction over crypto because that is the agency that has 
+proven itself for almost a hundred years to be the best agency 
+to regulate investment assets that are intangible. We have 
+extensive safeguards at the SEC dealing with prosecutorial 
+malpractice. The commissioners themselves have to approve 
+investment action. Most importantly, this is enforcement action 
+through the courts.
+    It is entirely appropriate that the SEC has brought 
+enforcement action against crypto, and especially against DEBT 
+Box. Because DEBT Box was clearly a security. They throwed a 
+red herring out. Well, they are part of the crypto world and 
+there are disputes as to whether certain tokens are securities, 
+but as the Howey case demonstrated, nobody claims that an 
+orange is security but an investment contract where you profit 
+from the work of others in developing an orange grove is a 
+security, and clearly the SEC acted appropriately in bringing 
+this action.
+    The SEC's received 18,000 tips of 50 percent increase over 
+the prior year. Last year, whistleblowers received $600 
+million. We need whistleblowers, and I yield back.
+    Chairwoman Wagner. The gentleman yields back. While we wait 
+for the ranking member, I think we will move on to our 
+testimony today.
+    We welcome the testimony of Professor Paul Eckert. 
+Professor Eckert is a professor of the practice of law at the 
+College of William and Mary Law School.
+    Mr. Nick Morgan. Mr. Morgan is the president and founder of 
+the Investor Choice Advocates Network.
+    Mr. Andrew Vollmer. Mr. Vollmer is the senior affiliated 
+scholar at the Mercatus Center and former SEC Deputy General 
+Counsel.
+    Mr. John Reed Stark. Mr. Stark is the president of John 
+Reed Stark Consulting and former Chief of the SEC Office of 
+Internet Enforcement.
+    We thank each of you for taking the time to be here. Each 
+of you be recognized for 5 minutes to give an oral presentation 
+of your testimony. Without objection, each of your written 
+statements will be made part of the record.
+    Professor Eckert, you are now recognized for 5 minutes to 
+give your oral remarks.
+
+ STATEMENT OF PROFESSOR PAUL ECKERT, PROFESSOR OF THE PRACTICE 
+          OF LAW, COLLEGE OF WILLIAM & MARY LAW SCHOOL
+
+    Mr. Eckert. Chairwoman Wagner, Ranking Member Sherman, and 
+members of the subcommittee, it is indeed an honor to be here 
+today. For more than two decades I represented clients in SEC 
+investigations. I retired from the private practice of law in 
+2022, and joined the faculty at my alma mater William and Mary 
+School of Law in VA, where I continue to teach and study 
+securities regulation. The views that I express today are 
+solely my own and not those of my former law firm or my current 
+employer.
+    I believe that well-regulated securities markets are 
+critical to our success as a Nation. The SEC and its division 
+of enforcement have safeguarded those markets for decades. Last 
+year, the division initiated nearly 1,000 investigations and 
+oversaw an existing portfolio of nearly 1,400 matters. Their 
+work is crucial, and by any measure over the years, they have 
+done exceedingly well. Yet, opportunities for improvement 
+surely exist, and this committee is right to examine possible 
+reforms.
+    The SEC has never in its history had the luxury to rest on 
+its laurels, or the improvidence to suggest that its practices 
+cannot be improved, and it is with this spirit in mind that I 
+will highlight three points from my written testimony.
+    First, delays in SEC investigations remain a persistent 
+challenge, and the SEC should restore a 2-year goal for the 
+completion of investigations. Until recently, the SEC had a 
+performance goal of filing enforcement actions within 2 years 
+of opening an investigation. There are good reasons for this, 
+and the SEC has repeatedly acknowledged them, and I detail them 
+in my written statement.
+    Yet, since at least 2016, only about half of enforcement 
+actions have been filed or closed within 2 years. These figures 
+are especially disappointing when one considers that about a 
+third of all enforcement actions are either so-called follow-on 
+administrative proceedings or delinquent filings matters for 
+which no investigative--or little investigative effort is 
+required.
+    Second, I believe that reformed to SEC disqualification 
+waiver procedures would allow for a more principled and 
+predictable process. There are a variety, as you know, of 
+automatic disqualifications. Some of them quite serious that 
+may arise from enforcement actions brought by the SEC and other 
+State and Federal regulatory authorities. Firms must assess the 
+need for relief from these disqualifications when negotiating 
+settlements and without weighing in on the merits of whether a 
+waiver should be granted at any particular circumstance, I 
+believe that there are three process reforms that would be 
+helpful.
+    First, restoration of the SEC's policy of allowing a 
+settling entity to request that the commission consider an 
+offer of settlement of the underlying enforcement action 
+combined with related-waiver applications. The commission would 
+in no way be committed to approving a waiver application, but 
+this mechanism would avoid the need for a chaotic exit of a 
+business line with a need for emergency relief to safeguard 
+existing clients and investors.
+    Second, for enforcement actions in which the assessment is 
+itself a party and has imposed sanctions that it believes fully 
+address the misconduct, I believe there should be a presumption 
+that no further disqualification is necessary.
+    And, finally, I believe that the procedures already 
+implemented by the SEC for waivers on regulation D 
+disqualification should be codified and extended to two other--
+excuse me, three other disqualifications. This would allow 
+State Attorney Generals (AGs) and other State and Federal 
+authorities to state in settlement papers their conclusion, if 
+they reach one, that further disqualification is neither 
+intended or necessary.
+    Finally, I believe that respondents in SEC administrative 
+enforcement proceedings seeking fines in other sanctions should 
+have a Federal removal right. As penalties and sanctions 
+permitted in administrative proceedings have become both more 
+severe and more common, we ought to reconsider the fairness of 
+allowing the SEC to rely on a forum that does not have the same 
+procedural protections that Americans have come to expect in 
+other types of governmental actions.
+    In my written testimony, I do identify three categories of 
+more traditional administrative proceedings that, in my view, 
+do not present the same concerns. Those are proceedings related 
+to stop orders, delinquent filings, and temporary trading 
+halts. Thank you very much, and I look forward to your 
+questions.
+
+    [The prepared statement of Mr. Eckert follows:]
+    
+    [GRAPHIC(S) NOT AVAILABLE IN TIFF FORMAT]  
+    
+    
+    Chairwoman Wagner. Thank you, Mr. Eckert. Mr. Morgan, you 
+are now recognized for 5 minutes for your oral remarks.
+
+   STATEMENT OF NICK MORGAN, PRESIDENT AND FOUNDER, INVESTOR 
+                    CHOICE ADVOCATES NETWORK 
+
+    Mr. Morgan. Thank you, Chairwoman Wagner, Ranking Member 
+Sherman, and distinguished members of the Subcommittee on 
+Capital Markets. My name is Nick Morgan, and I am the founder 
+and president of Investor Choice Advocates Network or ICAN. 
+ICAN provides pro bono representation to small investors and 
+entrepreneurs who could not otherwise afford counsel in SEC 
+proceedings. I appreciate the opportunity to provide some 
+observations about the way the SEC enforces the Federal 
+securities laws.
+    From my years as senior trial counsel at the SEC and the 
+Los Angeles office, I appreciate the importance of the SEC's 
+mission to protect investors. From my years as a partner in the 
+securities enforcement practices of two different multinational 
+law firms, I gained further perspective, which led me to found 
+ICAN, leave my law firm partnership, and put myself to serving 
+people who are facing SEC enforcement proceedings, but who 
+cannot afford counsel.
+    I will discuss what is often referred to as regulation by 
+enforcement, changes in policy on a piecemeal, case-by-case 
+basis without the transparency and public in put that a company 
+rulemaking and other methods.
+    However, I will address regulation by enforcement through 
+the experience of two ordinary people not accused of fraud or 
+of harming investors, ICAN's clients, Eric and Joseph.
+    Eric's encounter with the SEC began over 10 years ago and 
+is a story of an average financial services professional whose 
+life has been destroyed after he inadvertently ran afoul of the 
+SEC while simply doing his job.
+    To understand how regulation by enforcement has impacted 
+Eric's life, we first have to go back more than 30 years at a 
+time, decades before the SEC sued Eric, when a new financial 
+instrument was becoming popular.
+    At the time, in 2012, the D.C. Circuit Court of Appeals 
+determined the SEC did not have jurisdiction over this 
+financial instrument. Case closed but the beauty of regulation 
+by enforcement from the SEC's perspective is that if one court, 
+even a court as distinguished and important as the D.C. Circuit 
+Court of Appeals tells you that do not have jurisdiction, you 
+can simply shop your policy around to different forums, even 
+for decades until you find a judge who agrees with you. That is 
+what the SEC did later, years later.
+    Flash forward to 2014 when Eric worked as a sales agent for 
+a company selling the same financial instrument. After a 
+lengthy investigation, the SEC sued Eric in Federal court in 
+Los Angeles, asserting jurisdiction over the instruments, 
+alleging that the instruments should have been registered on 
+the Federal security laws.
+    Acknowledging that Eric did not act with fraudulent intent 
+and acknowledging the 30-year-old ruling from the D.C. Circuit, 
+the Federal court in Los Angeles nevertheless found Eric liable 
+for non-fraud registration violations and entered a permanent 
+injunction against him and ordered Eric to pay a quarter of a 
+million dollars in court penalties.
+    As a 60-year-old whose career and employment prospects had 
+been decimated by his years' long litigation with the SEC, Eric 
+did not have the means to pay even a fraction of that amount. 
+Moreover, the Federal court injunction caused Eric to be 
+designated a quote, unquote, ``bad actor'' and prompted the SEC 
+to start an entirely new administrative proceeding, seeking to 
+permanently bar him from the securities industry. Eric had 
+little choice but to appeal. That appeal is pending.
+    Joseph is Los Angeles entrepreneur who set out in 2014 to 
+create a production studio that would provide film and 
+television content for an underserved, diverse, urban audience. 
+When in 2016, the Obama Administration announced The JOBS Act, 
+Joseph was one of the first entrepreneurs to seize the chance 
+to grow his business, while giving members of his community the 
+opportunity to put their money to work as investors. Then the 
+SEC got involved.
+    Because of an unintentional violation of a SEC registration 
+requirement, the regulator threw the book at him without ever 
+alleging that Joseph or his company had committed any type of 
+fraud, harmed any investors, or misused investor funds. The SEC 
+ultimately took Joseph to Federal court in Los Angeles. In 
+Joseph's case, the issue of regulation by enforcement arises in 
+the way the SEC pursues discouragement in the absence of 
+investor harm.
+    Recently, courts, including the U.S. Supreme Court have 
+been critical of the SEC's usual approach to discouragement, 
+particularly in cases like Joseph's, in which the SEC does not 
+allege or prove any investor suffered financial harm. In fact, 
+last year, the Second Circuit Court of Appeals, specifically, 
+ruled against the SEC when it requested discouragement from a 
+defendant who had not caused any pecuniary harm to investors.
+    But Joseph lives in Los Angeles, rather than within the 
+Second Circuit. So the SEC has taken the position that it 
+remains free to ask the court to impose a judgment requiring 
+Joseph and his company to pay $1.2 million in discouragement, 
+even though the SEC never alleged investor harm in its 
+complaint and never presented any evidence of investor harm 
+during the case.
+    Rather than developing uniform policy with regard to 
+discouragement in non-financial harm cases, to rulemaking or 
+other methods, the SEC is addressing the issue through 
+piecemeal litigation on a case-by-case basis where it is free 
+to ignore adverse rulings in some jurisdictions to seek more 
+favorable results in other jurisdictions.
+    Among many problems, the SEC's regulation by enforcement 
+policy causes legal uncertainty for ordinary people, including 
+people not accused of fraud who are forced to litigate policy 
+matters on a case-by-case basis, even when a Federal Appellate 
+Court rules against the SEC on a particular policy. Thank you, 
+and I welcome any questions.
+
+    [The prepared statement of Mr. Morgan follows:]
+    
+    [GRAPHIC(S) NOT AVAILABLE IN TIFF FORMAT]  
+    
+    
+    Chairwoman Wagner. Thank you, Mr. Morgan.
+    Mr. Vollmer, you are now recognized for 5 minutes for your 
+oral remarks.
+
+ STATEMENT OF ANDREW VOLLMER, SENIOR AFFILIATED SCHOLAR AT THE 
+MERCATUS CENTER AND FORMER SEC DEPUTY GENERAL COUNSELJOHN REED 
+          STARK, PRESIDENT, JOHN REED STARK CONSULTING
+
+    Mr. Vollmer. Chair Wagner, Ranking Member Sherman, and 
+members of the subcommittee, the SEC enforcement process has 
+much to commend it, but it is also suffers from serious flaws. 
+My written statement describes several general problems with 
+the system and talks about three specific areas. The first is 
+that the statutes do not set a workable standard for 
+determining civil monetary penalties amounts and neither the 
+courts, nor the SEC has interpreted the law to set consistent 
+and predictable legal standards.
+    As a result, the SEC and courts have nearly total and 
+unreviewable discretion to set penalty amounts. This is 
+especially true in settlements, where as a practical matter, 
+the SEC enforcement staff rather than the commissioners set the 
+amount of the penalties. The area is lawless. That means 
+penalty amounts are often excessive, unpredictable, 
+inconsistent, and disproportionate to a reasonable assessment 
+of the severity of a violation.
+    The second topic my written statement talks about is 
+confusion created by the new discouragement statute, which 
+gives Federal courts the authority to award discouragement in 
+SEC enforcement cases. A key question the statute created is 
+whether discouragement, as authorized by the new statute, must 
+abide by equitable limitations the Supreme Court described in a 
+case called Liu v. SEC. The Federal courts have already split 
+on that question. In particular, whether discouragement may be 
+ordered if distributing the proceeds to injured investors is 
+not possible or not cost-effective.
+    Congress should enact clarifying amendments to prevent the 
+delay, uncertainty, and inconsistency that will occur if the 
+questions are left to the courts.
+    The third topic I address is the use of administrative 
+proceedings at the SEC to establish liability and sanctions for 
+violations of law. Although, the SEC has paused the use of what 
+I call APs, administrative proceedings, in the litigated 
+enforcement cases for the past few years.
+    The Supreme Court is reviewing constitutional questions in 
+this area and is expected to rule soon but if the court permits 
+APs to continue, Congress should act. The main problem is that 
+the procedures for APs, at the Securities and Exchange 
+Commission are biased against the defendant. Defendants do not 
+receive the kind of even-handed, independent treatment that 
+they receive in Federal court. This is true for several 
+reasons, starting with the lack of independence of the 
+decisionmakers, who are either SEC administrative law judges or 
+the commissioners themselves. The best solution would be to 
+eliminate APs and require the use of Federal courts for all SEC 
+enforcement matters. An alternative would be to give a 
+defendant the unqualified and unreviewable right to move an AP 
+to Federal court.
+    When you step back and assess the SEC enforcement process 
+as a whole, you see it needs reform. In short, the SEC 
+enforcement process overdeters beneficial capital markets' 
+activity. Congress should initiate a complete review of the 
+process by an independent group of experts. I look forward to 
+your questions.
+
+    [The prepared statement of Mr. Vollmer follows:]
+    
+    [GRAPHIC(S) NOT AVAILABLE IN TIFF FORMAT]  
+    
+
+    Chairwoman Wagner. I thank you, Mr. Vollmer.
+    We now turn to Mr. Reed Stark, you are recognized for 5 
+minutes, sir, for your oral remarks.
+
+   STATEMENT OF JOHN REED STARK, PRESIDENT, JOHN REED STARK 
+                           CONSULTING
+
+    Mr. Stark. Chairwoman Wagner, Ranking Member Sherman, and 
+members of the committee, it is my honor and privilege to sit 
+before you today. Thank you for inviting me to testify.
+    Some catchphrases are awesome, like May the Force Be With 
+You. Some catchphrases are hilarious, like More Cowbell and 
+some catchphrases are baseless and misleading, like Theranos' 
+famed mantra that One Tiny Drop Changes Everything. The 
+catchphrase of SEC regulation by enforcement, which I predict 
+you will hear over and over again today falls squarely into 
+that last category. Just plain false.
+    Today, I want to focus my remarks specifically on the 
+digital asset industry. I do this both because crypto promoters 
+represent the most important recent example of industry players 
+accusing the SEC of unfairly policing the markets. Also because 
+in all my years, I have never witnesses such a well-funded, 
+coordinated, and unfounded assault on the SEC and its mission. 
+Along these lines, the digital asset industry claims that by 
+failing to provide fair notice of SEC rules to the crypto 
+verse, the SEC consistently violates due process rights of 
+legitimate crypto financiers. That the SEC is a rogue, 
+regulatory outlaw engaged in a self-serving, politically 
+motivated power grab, stifling innovation, and impeding 
+investor empowerment.
+    Remarkably, even after the debacles of Futures Exchange 
+(FTX), BlockFi, Celsius, Terraform, Voyager, and so many other 
+crypto failures, the digital asset industry continues to repeat 
+these talking points in the vain hope that the more they say 
+it, the more people will believe it. What the digital asset 
+industry calls SEC regulation by enforcement, the rest of us 
+simply call enforcing the law.
+    Since 1934, the SEC Enforcement Division addressed emerging 
+issues with common sense and flexibility, and without the 
+benefit or hindrance of detailed prescriptions, including for 
+policing foreign bribery payments, municipal securities fraud, 
+derivative scam, unlawful insider trading, fictional prime 
+banks instruments, sub prime risk, eel farms, ostrich farms, 
+orange groves. The list goes on and on.
+    So-called digital asset investors are betting on the 
+efforts of the promoters and originators of these digital 
+assets. That triggers the 33 Act. So-called digital asset firms 
+have co-opted the nomenclature of the securities industry, 
+calling themselves exchangers and brokers and market makers, 
+creating a counterfeit venire of investment-related assurances, 
+integrity, expertise, and regulatory supervision. That triggers 
+the 34 Act.
+    The SEC Enforcement Division has had no choice but to act 
+in the face of this conduct. Without the SEC's vigorous 
+enforcement, these digital financial vehements will continue to 
+operate in the shadows with no transparency, no consumer 
+protections, and no accountability.
+    The bottom line is this. The sole Federal regulator charged 
+by Congress to determine what is a security and enforce rules 
+meant to protect investors has determined through successive 
+commissions, led by Republican and Democratic chairs, that 
+nearly all crypto offerings are securities. The courts have 
+agreed with the SEC's analysis time and time again.
+    Meanwhile, the promoters of digital assets claim to be 
+champions of a digitally transformative technological 
+revolution that is the future of finance and the future of 
+money. Yet, in an oddly hypocritical twist when the SEC comes 
+knocking, they argue in court papers that selling digital 
+assets is just like selling baseball cards, American Girl 
+dolls, or Beanie Babies.
+    Digital assets typically have no cash-flow, no yield, no 
+employees, no management, no balance sheet, no product, no 
+service, no history of operations, no earnings report, no 
+proven track record of adoption or alliance and that list goes 
+on, too. How can any financial analyst, let alone any everyday 
+investor conduct a proper valuation amidst such a boundless 
+data vacuum. This is the real reason why it is difficult for 
+the issuers and intermediaries of these digital assets to 
+register. They would be forced to answer tough questions about 
+why investors should invest in those securities and forced to 
+allow the SEC to examine, inspect, and audit their books, 
+records, and operations.
+    Do not get me wrong, the SEC is far from perfect. There are 
+SEC cases and SEC rules that I believe are unfair, and I agree 
+that SEC respondents should have a right of removal from SEC 
+administrative courts but unbalanced, the SEC is a remarkably 
+successful regulatory agency. By enforcing its effective proven 
+and evolving U.S. securities law framework, yet in the 
+cryptoverse, or elsewhere, the SEC has not gone rogue, but is 
+simply just doing its job.
+    Of course, digital asset advocates may not like the outcome 
+of SEC enforcement policing, but that does not amount to an 
+absence of due process and fair notice. It just means that the 
+asset industry needs to get its act together and adopt to the 
+laws that apply to it, not the other way around. Thank you.
+
+    [The prepared statement of Mr. Stark follows:]
+    
+    [GRAPHIC(S) NOT AVAILABLE IN TIFF FORMAT] 
+    
+    
+    Chairwoman Wagner. Thank you, Mr. Reed Stark. The chair now 
+recognizes the gentlelady from California and the ranking 
+member of the full committee, Ms. Waters, for 1 minute.
+
+STAEMENT OF HON. MAXINE WATERS, RANKING MEMBER OF THE FINANCIAL 
+   SERVICES COMMITTEE, A U.S. REPRESENTATIVE FROM CALIFORNIA
+
+    Ms. Waters. Thank you, Chair Wagner and Ranking Member 
+Sherman. Defending our in the SEC only empowers, fosters 
+drifters and those who know the law, but do not like it. Among 
+these are many crypto firms.
+    Today, the SEC under both Democratic and Republican chairs 
+has taken over 170 enforcement actions against crypto bad 
+actors. The crypto industry which publicly claims to warrant 
+regulation is suing the SEC for trying to regulate it. Despite 
+the fact the courts agree that the laws on the books are 
+applicable, crypto cannot have it both ways. We need strong 
+protections, not deregulation.
+    My message to the crypto industry and everyone else, 
+Democratics will always press for compliance, investor 
+protection, and market integrity.
+    We are going to have a bill on the floor Wednesday, another 
+attempt to kill off the SEC on Staff Accounting Bulletin No. 
+121 (SAB 121) of where they simply are trying to follow the 
+guidance of the SEC as it relates to disclosure and what to do 
+on the balance sheet. I yield back.
+    Chairwoman Wagner. The gentlelady's time has expired. We 
+will now turn to member questions, and I recognize myself for 5 
+minutes for questioning.
+    Mr. Morgan, I have been impressed with many of the amicus 
+briefs you have authorized in response to cases of SEC 
+overreach. I would like to start by briefly discussing two of 
+them with you today.
+    First, in the Jarkesy case, you filed a brief with Elon 
+Musk and Mark Cuban arguing that the SEC's cases before 
+administrative law judges raised serious constitutional and 
+fairness concerns. Would you elaborate on what those concerns 
+were and explain why the SEC should funnel more cases to the 
+Federal courts.
+    Mr. Morgan. Certainly, Chair Wagner, and thank you for the 
+question. The Jarkesy case is, of course, the case that Mr. 
+Vollmer referred to that is currently pending in the Supreme 
+Court, and the issue in that case is whether--there are several 
+issues. The issue we focused on is whether respondents to SEC 
+administrative proceedings are entitled to a jury, which we 
+think they are. The increased use of juries by the SEC followed 
+Dodd-Frank but since then there have been a number of Supreme 
+Court cases that have called into question the propriety.
+    The bottom line is Chair Wagner, the respondents do not get 
+the benefit of a jury trial. They are either--when they are in 
+an administrative proceeding--they are either presided over by 
+the commission itself, or by the administrative law judges and 
+these are in cases where the SEC is seeking penalties. So they 
+are entitled to a jury trial, and that is what at issue in that 
+case.
+    Chairwoman Wagner. In the interest of time, in the Merrill 
+case, you filed another brief with Elon Musk and Mark Cuban, 
+this time raising First Amendment and due process concerns with 
+the SEC's so-called gag rule. Would you explain why the gag 
+rule is problematic, and should the SEC get rid of the gag 
+rule?
+    Mr. Morgan. Certainly. The gag rule prevents defendants 
+from saying anything that contradicts the SEC's allegation in 
+their complaints. There are many problems with that. The First 
+Amendment problems were raise by Mr. Rambler himself. In our 
+brief, we raised an additional problem, which is the markets 
+the SEC would presume be the first to acknowledge are entitled 
+to transparency. If there is information that shareholders 
+should know about that's contrary to what's in the SEC's 
+complaint, the SEC should be insisting on full transparency. 
+The FTC does not require these gag orders; it is just the SEC. 
+There is nothing for them to be afraid of.
+    Chairwoman Wagner. No way to defend yourself.
+    Mr. Vollmer, in an article last year you wrote that, I 
+quote, In Fiscal Year 2022, the SEC brought 462 enforcement 
+cases that ordered total penalties of $4.2 billion. That, sir, 
+is over $9 million on average for each case.
+    Mr. Vollmer, can you explain how that is possible when the 
+governing statutes provides a maximum penalty of $11,000 to a 
+$1.1 million per violation. Is the SEC staff simply ignoring 
+these statutes and what steps can Congress take to fix this 
+problem?
+    Mr. Vollmer. Chair Wagner, excessive penalties are a 
+problem because of ambiguous statutory language. So each of 
+those maximum penalty amounts connect to the word 
+``violation,'' and so it is all, how do you define a violation? 
+That is why I say there are no predictable and consistent rules 
+because the courts have not established a rule, and the SEC has 
+not established a rule. So courts and the SEC are free to set 
+penalty amounts and it is particularly a problem in 
+settlements.
+    As you know, nearly all SEC enforcement cases settle and 
+with no adequate standard about how to define a violation, the 
+staff is completely free to set within its own discretion a 
+penalty amount. That is why you have these massive penalties 
+that are disproportionate to the severity of violations. 
+Congress should amend the language of the penalty statutes and 
+one of the bills you have as a draft language.
+    Chairwoman Wagner. Yes, good and we plan to do that.
+    Mr. Eckert, in her remarks to the SEC Speaks on April 2, 
+2024, Commissioner Purse stated that the commission's quick 
+draw of its enforcement gun should concern anyone who cares 
+about this great institution and the amazing markets that we 
+regulate.
+    I share Commissioner Purse's concerns.
+    Mr. Eckert, would you explain why the SEC's quick draw of 
+its enforcement guns is so problematic?
+    Mr. Eckert. Well, I believe there are times--and this is 
+why I think the comment referred to--when the SEC seems to 
+undervalue the nonenforcement alternatives that are at their 
+disposal, deficiency letters, interpretive guidance, 21-A 
+reports, or simply informal staff guidance. These things can 
+have a more immediate and wider impact than one-off enforcement 
+actions at times.
+    Chairwoman Wagner. My time has expired, and I thank you.
+    The chair now recognizes the distinguished ranking member, 
+Mr. Sherman, for 5 minutes for his questions.
+    Mr. Sherman. First, I would like to turn to this list of 
+legislation that we are presumably dealing with in this hearing 
+and point out that the vast--first of all, the vast majority of 
+these bills are uni-partisan. Second, most of them have little 
+to do with this hearing. I guess you can call a hearing 
+enforcement and then say any substantive rule that the SEC's 
+thinking of doing, it needs to be enforced, but this hearing is 
+about the enforcement process, not about the substantive rules.
+    So if the majority believes that before we consider a bill 
+we should have a hearing about a bill, I look forward to a 
+hearing that focuses on these bills.
+    Mr. Vollmer says that we are over-deterring beneficial 
+actions. I think we are under-deterring wrongful actions and 
+there is no greater focus of this than the crypto industry.
+    Let us remember, we do not have a perfect political system. 
+The crypto industry has all the money. They make money by 
+literally making money, and they spend hundreds of millions of 
+dollars trying to influence Congress. Those who have favor of 
+effective tax enforcement do not have a pack, and the people 
+who enforce our sanctions laws do not have a lobbyist.
+    The crypto industry is very clear. They regard the U.S. 
+Government as a criminal enterprise. They promise that they 
+will do whatever--use a very effective tool to defeat efforts 
+to enforce our tax laws and our sanction laws. They say that 
+the role of the U.S. dollar, which benefits America 
+tremendously in terms of economic and the national security 
+power, is illegitimate. That the U.S. dollar does not deserve 
+this role, and that wish to partially displace this, then they 
+have come up with a mixer technology.
+    Mr. Stark, other than mixing up law enforcement, is there 
+any legitimate purpose for a mixer?
+    Mr. Stark. No.
+    Mr. Sherman. I would point out that for hundreds of years, 
+we had outlawed burglary tools. Burglars would dream of 
+burglaries as successful as we have seen in the crypto world. 
+We are told on the one hand that enforcement takes too long and 
+lags; and then we are told that we ignore due process. You 
+cannot have due process and speed usually at the same time, but 
+I look forward to working with my Republican colleagues on 
+legislation to perhaps skip some of the enforcement processes 
+to make it a faster approach.
+    Mr. Stark, are we over-deterring beneficial actions in our 
+capital markets?
+    Mr. Stark. I do not think so, Congressman. Taking crypto, 
+for example, if the SEC were not out there deterring crypto and 
+bringing all of these cases--by the way, most of which, in fact 
+I would argue, all of which they have won--if the SEC were not 
+out there, investors would just lose more and more money, and 
+there would be tremendous systemic risk to U.S. capital 
+markets.
+    Remember, for these crypto companies, there is no 
+regulation whatsoever, no audits, no examinations, no net 
+capital requirements. Nothing.
+    Mr. Sherman. I would point out that whether the SEC wins or 
+loses means how the courts apply the Howey case from the 1940s 
+dealing with oranges. That is a peculiar way to determine how 
+much we should regulate crypto. I applaud the SEC and their 
+legal team in gaining jurisdiction by applying that case, but 
+Congress should vest all authority--or should vest full 
+authority in the SEC to regulate crypto.
+    No investment area has been the subject of so much investor 
+fraud. No investment promises to undermine the role of the U.S. 
+dollar and to defeat U.S. law enforcement. Yet, Congress sits 
+back and let's the courts decide whether the SEC has 
+jurisdiction by counting oranges in an orange grove in a 1940s 
+orange grove that I am sure is a suburban subdivision now.
+    So I would just say that the SEC certainly has not gone 
+rogue. We needy definitive standards, and those standards need 
+to be tough enough to deal with those who would cheat 
+investors. I yield back.
+    Chairwoman Wagner. The gentleman's time has expired. The 
+chair now recognizes the gentleman from Oklahoma, Mr. Lucas, 
+for 5 minutes.
+    Mr. Lucas. Thank you, Madam Chair. Since the Biden 
+Administration could not implement its climate agenda through 
+the legislative process, it has turned to the agencies to push 
+climate policies on their own. The SEC is on the front lines of 
+this effort by pushing to mandate climate disclosures on public 
+companies and to embolden climate activist shareholder 
+proposals. The SEC also created a task force focused on climate 
+and The Society of Exploration Geophysicists (SEG) issues with 
+an enhanced focus on climate-related risk in the SEC's 
+examinations. The SEC's Division of Enforcement should have a 
+straightforward function. If security laws are violated, the 
+enforcement division takes actions to make investors whole and 
+to punish the bad actors. If you break the law, you pay.
+    Unfortunately, recent high-profile climate-related 
+enforcement actions have illustrated that the SEC plans to use 
+enforcement action as an instrument of policy. Now, it is not 
+just public filings such as 10-Ks that the SEC is assessing, it 
+is voluntary sustainability reports, it is self-published 
+climate information on a company's website, and it is even 
+public comments from a company CEO. The SEC aims to use 
+enforcement cases to signal to the markets the type of climate-
+related policies and procedures that are acceptable.
+    Now, this runs the risk of irreversibly harming the SEC's 
+reputation and damages the willingness of companies to stay in 
+public markets that everyday investors benefit from.
+    Mr. Vollmer, could you discuss from a high level the harm 
+to public markets if the SEC's enforcement arm is called into 
+question? What is going to happen when something jerks their 
+chain over this?
+    Mr. Vollmer. Yes, well, the enforcement function is really 
+important to the smooth and efficient operation of the capital 
+markets overall but because you need to have the rules set out 
+in advance and clear to people, which you had recognized, but 
+they have to be enforced as well. So all of us, I think, at 
+this table believe in strong enforcement function. The problem 
+is the rules have to apply to the enforcement agent as well, to 
+the law enforcement agent agency. When people begin to doubt 
+the reliability and the merits of the enforcement cases, it 
+generates and builds disregard for the law, which then in the 
+longer term disserves the capital formation function. So 
+enforcement is very important, but it need to be done in a 
+right way.
+    Mr. Lucas. Mr. Vollmer, from the perspective of a small 
+issuer of securities or a private company looking to raise 
+public funds, what are the risks of having an unpredictable 
+enforcement arm of the SEC that may shift focus from one 
+administration to the next?
+    Mr. Morgan. The risks are perversely an incentive to 
+disclose less information. You pointed out that often liability 
+will hinge on something that is not in a 10-K, it is in an 
+offhand comment made by CEO, or it is in policies that are 
+published publicly. The perverse incentive there is--and it is 
+unfortunate--is that there will be few of those disclosures, so 
+that there is less of a hook for the SEC to hang liability on 
+after something happens that is unpredictable.
+    Mr. Lucas. Shifting to another topic that has captured the 
+attention of Congress and the regulators, artificial 
+intelligence. The SEC recently announced settlements with two 
+investment advisors that were accused of misrepresenting their 
+use of AI. A new term was given for this, I believe, it is 
+called AI washing. We, of course, want capital markets to be 
+adaptable to new technologies that would allow the United 
+States to maintain the most robust capital markets in the 
+world. At the same time, we must make sure the emergence of new 
+technologies is not a cloud cover for firms to mislead the 
+public and investors.
+    Mr. Vollmer, in your view, how should the SEC and Congress 
+approach the issue of AI washing?
+    Mr. Vollmer. The two cases that you mentioned are really 
+thoroughly straightforward investment advisor cases and did not 
+really break any new ground. They were touted by the SEC as to 
+the amount, AI washing, but the cases were not really AI cases; 
+they were about what the defendant had said about their use of 
+AI. In fact, the cases really were non-AI cases.
+    So I think that the SEC should be careful not to stray from 
+its conventional, established boundaries and their effort in 
+the AI area needs to make sure that companies or investment 
+advisors are using complete and accurate disclosures about 
+their use of AI.
+    Mr. Lucas. My time has expired, Madam Chair.
+    Chairwoman Wagner. The gentleman yields back. The chair now 
+recognizes the gentlelady from California and the ranking 
+member of the full committee, Ms. Waters, for 5 minutes.
+    Ms. Waters. Thank you very much.
+    Mr. Stark, this month in a significant win for the SEC, a 
+U.S. District Court judge ruled that the agency could proceed 
+in its case against Coinbase. The agency had previously alleged 
+Coinbase was illegally operating as an unregistered security 
+exchange broker and curry agency. The court held that because 
+some of the tokens traded on the Coinbased platform met the 
+definition of investment contracts. The SEC can move forward 
+with this case.
+    In an 84-page opinion, the judge asserted that--and I 
+quote, The crypto nomenclature may be of recent vintage, but 
+the challenged transactions fall comfortably within the 
+framework the courts have used to identify security for nearly 
+80 years. Quote, unquote.
+    Now what are your thoughts on this opinion? Do you agree 
+that the SEC has clear, legal authority to regulate crypto 
+currencies and securities and crypto platforms and securities 
+exchanges and brokers?
+    And, finally, how is the SOC exercising its authority? I 
+just heard that they should stay within their boundaries. Would 
+you share your thoughts?
+    Mr. Stark. I agree that they should stay within their 
+boundaries, and this is precisely within their boundaries, 
+Congresswoman. I looked at the Coinbase decision and the motion 
+to dismiss, and what is so remarkable about all of these 
+crypto-related decisions is these judges have taken extensive 
+time to explain what is pretty obvious to most securities 
+lawyers. Probably to all securities lawyers. That when it comes 
+to these crypto assets, however you shape them, they are 
+obviously securities.
+    The 33 Act was created after the 1929 crash. It was set up 
+to say, look, if you are selling securities, selling 
+investments to people, you are going to have to register, and 
+then the 34 Act said, look, if you were an intermediary and you 
+are transacting for people in securities, then you have to 
+register.
+    The 40 Act said, if you were advising about securities or 
+you are bundling these securities, then you have to register. 
+So these are not very complicated ideas, it is the ideas to 
+protect individuals and protect market integrity. Time and 
+again if you look at all these decisions, and I have read every 
+single one of them, you are talking about almost 200 SEC cases 
+that are crypto-related. You have the LBRY case, the kick case, 
+the Terraform Labs case where judges have really gone out of 
+their way to present exhaustive analyses about these tokens, or 
+whatever you called them, why this mathematical formula of 
+digital asset is a security. I think it is pretty obvious to 
+these judges and pretty obvious to most securities lawyers as 
+well.
+    Ms. Waters. Thank you very much. I also heard--I think that 
+is Mr. Vollmer say that we should be careful about penalties; 
+that we are charging too many penalties. Too many people inside 
+the SEC have the ability to establish what the penalties are. 
+Do have any thoughts on that?
+    Mr. Stark. Absolutely, I agreed with Mr. Vollmer that when 
+it comes to penalties, the statutes that are written talk about 
+violations. I find it surprising that this committee is talking 
+about things like violations of SEC statute. Look at the recent 
+sentencing of Changpeng Zhao (CZ) in the Binance scandal. 
+Binance paid a $4.3 billion fine. That is, I think, the largest 
+in history with respect to their anti-money laundering 
+violations.
+    There is now a monitor at Binance with the most robust 
+monitorship I have ever seen in my 35 years working in this 
+industry. What do these money laundering--what do they mean? 
+Why do they have these? Because of all these dire extranalities 
+of things like crypto, ransomware, child pornography, human sex 
+trafficking, and the sanction of invasion, terrorist activities 
+from rogue nations. That is why we have these important anti-
+money laundering (AML) requirements, and yet CZ was sentenced 
+to 4 months. I would much rather see a hearing on that. Can we 
+do something to meet for someone like CZ to go to prison for a 
+longer time than 4 months and come out with billions of 
+dollars? This idea that better to ask--better to beg 
+forgiveness than ask permission. It has become a crypto 
+rhetorical staple, and so when I look at these sentences, that 
+is what I feel like we should be talking about, Congresswoman.
+    Ms. Waters. Thank you, sir, very much, and I yield back.
+    Chairwoman Wagner. The gentlelady yields back.
+    The chair now recognizes the gentleman from Texas, Mr. 
+Sessions, 5 minutes
+    Mr. Sessions. Madam Chairman, thank you very much. I find 
+this hearing that you have initiated very interesting and the 
+comments also. I would just say I find it also interesting, as 
+the gentleman talked about interesting things, I find it 
+interesting that a crypto fraudster would meet with the SEC 
+chairman. I found that very disturbing.
+    Mr. Eckert, I would like--because I think you have written 
+a lot about the administrative law judges and their roles where 
+the SEC refers to them to do much of the dialogs that take 
+place, including being the oversight, the judge, and the jury. 
+I have 5 minutes, 4 minutes, 10 seconds. Can you talk about 
+this?
+    Mr. Eckert. Sure. The SEC's administrative enforcement 
+forum has existed for a long time. Until 1990, its use was 
+largely to essentially vindicate the SEC would often call 
+public rights. So think about, like, the SEC regulates 
+broadcast licenses, we license new issuances of securities, 
+market participants, et cetera, and their use of that 
+enforcement authority in that forum was really to administer 
+the registration processes and the like.
+    Beginning in 1990 and then much more with Dodd Frank, 
+enforcement actions as such were being brought----
+    Mr. Sessions. Is Congress nonspecific in this Dodd Frank 
+legislation?
+    Mr. Eckert. Yes, in the Dodd-Frank legislation, Congress 
+conferred authority to the SEC to find unregulated individuals, 
+unregulated companies in the administrative forum for the first 
+time.
+    Mr. Sessions. So you think, I think, do you think that we 
+should come back as Congress and look at that?
+    Mr. Eckert. I do.
+    Mr. Sessions. What might be that potential balance that--
+because we do not want to harm the SEC, we want them to do 
+their job. I think the chairwoman talked about it, fairness and 
+trust as a regulator. I would agree with her. Where would that 
+fairness and trust reside?
+    Mr. Eckert. I think the biggest concern was that somehow 
+without this administrative forum available to the enforcement 
+division, they would be overwhelmed--well, courts would be 
+overwhelmed. In the last 2 or 3 years they have not had the 
+ability or had chose not to use it. They are marching along 
+just fine in terms of their enforcement docket. A removal right 
+would allow for people to assert private rights, as we expect 
+in kind of rogue cases. They could elect to remain in the 
+administrative forum, much like people consent to magistrate 
+trials.
+    Mr. Sessions. So there could be--once the enforcement 
+action is taken, then that adjudication, if that is a correct 
+term to use.
+    Mr. Eckert. Yes.
+    Mr. Sessions. The adjudication then would be up to an 
+agreement that the person who was being charged could go to 
+Federal court or administrative--or the Administrative 
+Procedures----
+    Mr. Eckert. Exactly. There may be reasons why a respondent 
+would choose the SEC's forum. It is faster. There is fewer 
+rules. There is less discovery. That may be an advantage, but 
+the respondent could elect to remove the Federal District Court 
+and enjoy the rights under the Federal Rules of Civil Procedure 
+and Evidence.
+    Mr. Sessions. Yes, great.
+    Mr. Morgan, I want to move to one other question that dealt 
+with, I think, something that you spoke about. That is the 
+length of time that it takes the SEC to even acknowledge a 
+complaint and to resolve that.
+    Can you talk to us about what that balance and fairness 
+that the chairwoman talked about, fairness and trust as 
+regulators? Which Congress take away from how that would be?
+    Mr. Morgan. Well, so the length of time that it takes to 
+conduct an investigation is just too long for most ordinary 
+Americans to be able to survive. So there is a real need, just 
+even by people who were never accused of anything to speed this 
+process up. There was a provision in Dodd Frank that required 
+the SEC to bring an action within a certain amount of time of 
+giving a so-called wells notice. In my experience, that 
+provision, that requirement has by and large been ignored. So 
+putting more teeth into that requirement would be very helpful.
+    Mr. Sessions. I have stated a couple times, but when my 
+father was the director of the Federal Bureau of Investigation, 
+he became aware of that the Bureau would start an 
+investigation, maybe move all the way through that before they 
+charged someone. He found--and I think initiated that--that if 
+there is competent, legal counsel against someone they are 
+charging or begun that investigation, the Bureau should move to 
+that competent, legal source to resolve the matter, not to 
+carry it on for forever. I think it would exist with SEC 
+lawyers. Madam Chairman, I yield back my time. Thank you very 
+much.
+    Chairwoman Wagner. The gentleman's time has expired. The 
+chair now recognizes the gentleman from Georgia, Mr. Scott, for 
+5 minutes.
+    Mr. Scott. Thank you, Chairlady, I appreciate that.
+    Mr. Eckert, my concern is this. If we force through overly, 
+complicated rules like this, we risk having more small 
+businesses and more startups losing their ability to raise 
+money, to raise capital. Do you agree?
+    Mr. Eckert. In terms of the removal right from 
+administrative proceedings?
+    Mr. Scott. Yes.
+    Mr. Eckert. I think, in my experience, particularly the 
+small businesses prefer a Federal court venue because they are 
+used to that in their ordinary course of business, commercial 
+litigation.
+    Mr. Scott. Do you generally agree that improvements to 
+market transparency standards by the SEC should provide 
+participants with benefits while also balancing the costs of 
+operating in this space?
+    Mr. Eckert. As a general principle, I have no objection 
+with that at all.
+    Mr. Scott. Now, I have some information here from the 
+Municipal Securities Rulemaking Board (MSRB), and they found 
+that, in 2022, approximately 73 percent of the trades in the 
+municipal securities market currently subject to the 15-minute 
+reporting timeframe were reported within 1 minute of execution. 
+It also found that 97 percent of trades were reported within 5 
+minutes.
+    So, while it seems that the 1-minute reporting timeframe is 
+already happening, a number of comments have raised concerns 
+with the technological feasibility of the proposal, arguing 
+that subjecting the fixed income market to any shortened 
+requirement was a misguided approach.
+    So, Professor Eckert, can you explain how fixed income 
+markets, including the municipal security markets, differs from 
+equity markets, particularly when it comes to technology, 
+manual processing trades, and automation.
+    Mr. Eckert. Sure. This takes me back a while, but, yes, 
+the--the bond markets and the equity markets are very 
+different. The bond markets tend to be decentralized still over 
+the counter markets.
+    I have represented a number of clients in this area over 
+the years. What the SEC and Financial Industry Regulatory 
+Authority (FINRA) and the MSRB have been doing is to try to 
+what we would call equitize the debt markets a little bit. So 
+you see, in terms of trade reporting and transaction reporting, 
+increased demands on the fixed income side.
+    Mr. Scott. Uh-huh.
+    Mr. Eckert. There are always concerns with incremental 
+increases in trade reporting and shortening the times that you 
+will chill liquidity, which is a big concern in the debt 
+markets.
+    Mr. Scott. Well, it is very important. Why is it important 
+for regulators to consider certain types of manual trade 
+exceptions with a shorter timeframe being implemented in a 
+phased manner?
+    Mr. Eckert. I am not sure I am familiar with that 
+particular requirement, but when you have manual trade 
+processing, that usually takes longer. So you still have, even 
+in some of the back waters of the fixed income markets, actual 
+paper order tickets and manual trades reporting.
+    Mr. Scott. Yes. You highlighted manual trade exceptions. 
+Does a manual trade exception strike the appropriate balance 
+between shorter reporting timeframes and avoiding disruptions 
+to the marketplace, and is it consistent with previous 
+regulatory authority?
+    Mr. Eckert. Yes. I cannot remember this particular one. 
+This may go back some years, but I think what you have in the 
+municipal bond reporting area years ago was there was really 
+technological issues with transaction reporting. Firms did not 
+have front-end systems that connected directly with FINRA or 
+the MSRB's trade reporting system.
+    Mr. Scott. Well, in your estimation, are we doing the right 
+thing here with this rule, with this approach? I am somewhat 
+concerned about, when we have these overcomplicated rules, are 
+we really taking into consideration the impact that it has on 
+the ability to smaller firms and to raise the necessary 
+capital?
+    Mr. Eckert. We may be talking about two different things, 
+but I do not think I have ever advocated too rapid a trade 
+reporting system for small firms or for the--my representations 
+in this area have been on behalf of the trade association for 
+dealers.
+    Chairwoman Wagner. My apologies, but the gentleman's time 
+has expired. I am so sorry, Mr. Scott.
+    Mr. Scott. Thank you.
+    Chairwoman Wagner. If you would finish your reply in 
+writing, that would be great. Thank you so much.
+    The chair now recognizes the gentleman from Michigan, Mr. 
+Huizenga, who is also the chair of the Subcommittee on 
+Oversight and Investigation, for 5 minutes.
+    Mr. Huizenga. Thank you, Madam Chair. I appreciate your 
+time for the witnesses here.
+    Mr. Morgan, I want to say thank you for sharing that story 
+of both Eric and Joseph and the work that you are doing to 
+represent those who may not have the means to represent 
+themselves, and it does sound egregious from where I am sitting 
+as to some of those actions from the SEC.
+    The SEC's enforcement function serves an important role. 
+Nobody doubts that, but they are supposed to be instilling 
+confidence in our markets so that investors may safely invest 
+and save for their retirement. However, in the DEBT Box case, a 
+judge sanctioned two SEC lawyers for committing a, quote, 
+``gross abuse of power.'' According to reports, the abuse of 
+power is so egregious, the two attorneys resigned after facing 
+threats of termination.
+    Given your experience, Mr. Morgan, as a former SEC trial 
+attorney, what is your reaction when you hear what these SEC 
+attorneys did and how they acted?
+    Mr. Morgan. My reaction is the process needs to be changed. 
+I do not think it is a problem with the ethics of the SEC 
+enforcement staff in general. That is clearly not in question.
+    The problem with the DEBT Box case is they proceeded by way 
+of a so-called ex parte hearing where the defendant's counsel 
+were not present. There may be extreme instances where that is 
+an appropriate way to go, but the entire problem came down to 
+the fact that the defense counsel could not point out the 
+obvious, these things the commission attorneys are saying are 
+not true.
+    Mr. Huizenga. Yes. Madam Chair, in light of the DEBT Box 
+case, I would like to enter into the record a letter I sent to 
+the SEC's Office of Inspector General, which asks them to 
+perform an audit of the agency's performance review process, 
+which ultimately supports their own recruitment and retention.
+    Chairwoman Wagner. Without objection.
+
+    [The information referred to can be found in the appendix.]
+
+    Mr. Huizenga. Thank you.
+    Mr. Vollmer, Mr. Eckert, I am going to turn to you. Since 
+Chair Gensler took the helm at the SEC, his Enforcement 
+Division has used the Wells Process--and I think, Mr. Morgan, 
+you had just mentioned that as well--at an astonishing rate, 
+especially when it comes to digital assets. Yesterday, it was 
+Robinhood; before that, it was Coinbase and a few other notable 
+firms.
+    Regardless of how much he wants companies to, quote--his 
+words--come in and register, I think that we can all agree that 
+is not as simple as that, which is why I support Chairman 
+McHenry and the committee's work to provide clarity through the 
+legislative process.
+    In some cases, those Wells notices just sit out there. Mr. 
+Sessions talked about that with his dad's experience with the 
+Federal Bureau of Investigation (FBI). Where here you see the 
+SEC issuing these, but does not pursue litigation, but they 
+also will not close them out. Obviously, if there is a company 
+that receives one of these notices, you are left in limbo. 
+Ultimately, it impacts decisions on where you would take the 
+company. Certainly, impacts shareholders and consumers.
+    Mr. Vollmer, and then I would like to hear from Mr. Eckert 
+here quickly. First, do you believe the SEC is abusing the 
+Wells Process, and two, how does this divert from the common 
+practices and operations that the SEC has used in the past?
+    By the way, you had said something, conventional and 
+established boundaries. I would like to add in another word. 
+How about legal boundaries? Because they have been getting 
+their you-know-whats handed to them and by the courts as of 
+late. Please, if you would address that.
+    Mr. Vollmer. I agree with adding legal. The Wells Process 
+is basically a good process. In fact, your criticisms, I think, 
+do not go to the Wells Process itself. It goes to what happens 
+within the commission staff after the--I am going to call them 
+a defendant. They are not a defendant yet, but I am just going 
+to call them that--sends in their Wells memorandum, which is 
+trying to talk the staff out of a case. That is where problems 
+can occur.
+    The staff can just go silent and can go silent for a very 
+long time and that is when the problems you identify can occur.
+    Mr. Huizenga. Yes. I do not think anybody has a problem 
+with the Wells Process per se of issuing it. It is then what 
+happens, right?
+    Mr. Eckert, you want to weigh in on this?
+    Mr. Eckert. Sure. It tends to become public. It is not a 
+public event, but there are pressures on----
+    Mr. Huizenga. Oh, would this be maybe naming and shaming? I 
+mean, that is another phrase that might be worn out like ``more 
+cowbell.''
+    Mr. Eckert. It can work out that way. I think a lot of 
+times companies just have pressure to disclose, to make 
+disclosures. It may be that counterparties, vendors, 
+individuals make disclosure. It does trigger registration 
+amendments for regulated firms, so it gets public that way.
+    One of the good things of the Dodd-Frank provision that put 
+the 6-month tail on it was it forced engagement earlier. We 
+have practices now that are pre-Wells, and I think the more 
+investigated an entity gets to engage, the better.
+    Mr. Huizenga. That is going to lead into this, and we are 
+going to need to get written responses.
+    If the SEC enforcement staff decides not to move forward 
+with litigation, the required process and timeline for 
+termination does not seem to be adhered, correct? We can get 
+those answers in writing, if that is all right.
+    Chairwoman Wagner. If the witness could respond in writing, 
+I would appreciate it.
+    The chair now recognizes the gentleman from California, Mr. 
+Vargas, for 5 minutes.
+    Mr. Vargas. Madam Chair, thank you very much. I think this 
+has been a very good hearing. I appreciate it very much. In 
+fact, up to now, I think it has been eminently reasonable, very 
+much so.
+    I do want to--and there is different opinions, and that is 
+fine. I think that is very important. I do want to ask a 
+question that I try to ask most of the witnesses that come 
+before us.
+    How many of you believe in climate change? If you could 
+just raise your hand. Good. I mean, the reason I am so pleased 
+with that, when I started politics 20 years ago, one person 
+would have raised their hand. Now, thank God, even the 
+witnesses on the other side are raising their hand.
+    Mr. Morgan, you provided two compelling examples of people 
+who I think probably did get hurt by the system. I do not know. 
+I do not know all the facts, but they seemed quite compelling 
+as you provided the information, and I assume that they are 
+true.
+    Also, there were other statistics that were thrown out 
+showing how many enforcement actions there are. There are so 
+many. I have to tell you, the law gets it wrong sometimes. I 
+mean, all the way up to innocent people being convicted of 
+murder and us finding out later with better evidence, 
+scientific evidence, find out the person was innocent, and he 
+or she has been held in prison for a long time. Of course, we 
+make mistakes. That happens.
+    You gave two compelling examples, but you also saw all the 
+statistics that generally the SEC gets it right. Is that 
+correct, or is that not correct? Go ahead and answer.
+    Mr. Morgan. Yes. No, that is not actually correct.
+    Mr. Vargas. It is not?
+    Mr. Morgan. I think the statistics you are referring to 
+refer to settled cases, which the SEC puts in the win column. 
+Having represented a number of people who felt that the choice 
+between settling or litigating was a Hobson's choice, that they 
+could not afford to litigate, results in a, quote/unquote, win 
+when they settle.
+    I think that the cost of confronting the SEC is exorbitant 
+for ordinary people. What ends up happening is you get a huge 
+win rate because the SEC threatens financial and professional 
+ruin.
+    Mr. Vargas. Yes, and in fact, you said that is one of the 
+reasons you set up your firm. I think it is a noble thing. 
+Again, that is why I think this is eminently reasonable.
+    Mr. Stark, would you disagree with the amount of cases that 
+it gets wrong?
+    Mr. Stark. Absolutely. I have worked at the SEC for almost 
+20 years in the Enforcement Division, including 11 as chief of 
+the Office of Internet Enforcement. I think every case we ever 
+did in the Office of Internet Enforcement we got right, and I 
+think majority of staff would feel that way.
+    Mr. Vargas. I bet you got a couple wrong, just to be honest 
+with you. I mean, been around the courts long enough; but I am 
+sure you think you got them all right. They always do, which is 
+fine. I mean, that is one of the reasons we have these 
+discussions.
+    I think there should be some zeal on the part of the people 
+who are at these--whether it is law enforcement or SEC, so I 
+think that is appropriate.
+    Mr. Morgan, I do not want to pick on you, but you also said 
+something else that was quite compelling to me, and that is--
+and I want to quote you because I think this is correct--that 
+markets are entitled to transparency. I think you said that. I 
+do not want to put words in your mouth, but I believe that is 
+what you said. I agree with that.
+    So I look at the information of environmental, social, and 
+governance (ESG), and I see that some on the other side and 
+some states do not want that information to be transparent. You 
+also said there should be--others said that there should be--I 
+think you did, actually--there should be uniform policy and not 
+a case-by-case basis enforcement.
+    It seems like that is what the SEC is trying to do with its 
+climate rule, is it not? Mr. Morgan, I will let you answer.
+    Mr. Morgan. I do prefer rulemaking in this context to 
+piecemeal litigation over the issue. There is no question. That 
+does not mean that a particular rule is the right way to go. 
+The benefit of rulemaking is we can all look at the proposed 
+rule. We can criticize it. We can comment on it.
+    Unfortunately, with regard to that specific rule, the 
+climate disclosure rule, the final rule changed substantially 
+from the previous versions, and so the public was denied the 
+opportunity to comment on that.
+    Mr. Vargas. Mr. Stark, would you agree with that?
+    Mr. Stark. Yes. I think that, when you are looking at rules 
+and the SEC--for example, in materiality----
+    Mr. Vargas. I will only give you about 20 seconds because I 
+am going to cut you off.
+    Mr. Stark. Okay. Well, when it comes to materiality, for 
+example, in the area of cybersecurity, you can use the 
+materiality standard or you can use a specific rule that the 
+SEC has come out with.
+    I think the materiality standard would be a lot better than 
+the rule because the rule seems kind of random to me in 
+requiring disclosure in 4 days. That is how to answer your 
+question quickly.
+    Mr. Vargas. No, no.
+    Mr. Stark. I think Mr. Morgan is right, though.
+    Mr. Vargas. I am going to cut you off as I promised, and 
+the reason for that is at the beginning they said that we need 
+to enhance public trust of these institutions. The public trust 
+and our institutions are falling. They are.
+    When you called these institutions fake, when you have the 
+former President today going before a court with pornography, 
+all this stuff, of course, our institutions--so we have to 
+change and that is why I think this hearing was so good.
+    Thank you. I yield back.
+    Chairwoman Wagner. The gentleman's time has expired.
+    The chair now recognizes the gentleman from Pennsylvania, 
+Mr. Meuser, for 5 minutes.
+    Mr. Meuser. Thank you, Madam Chairwoman. Thank you all for 
+being here.
+    So the SEC, of course, is tasked with safeguarding 
+investors, ensuring fair markets, promoting capital formation. 
+Current SEC leadership seems to have strayed from at least two 
+or three of these objectives, focusing instead on aggressive 
+enforcement and rapid rulemaking, and totally neglecting, in my 
+view, market feedback, and its so-called safeguarding is 
+backfiring, and the data supports that.
+    At a hearing earlier this year, David Burton from The 
+Heritage Foundation, I asked to rate the SEC's helpfulness to 
+small businesses and investors on a scale of 1 to 10. He rated 
+Chair Gensler's SEC as zero out of 10 but suggests that the SEC 
+could reach a 9 out of 10 if it prioritized meaningful reforms.
+    Tom Quaadman from the U.S. Chamber of Commerce echoed these 
+concerns, criticizing the SEC for repeatedly undertaking 
+rushed, unworkable, and politically motivated rulemakings and 
+undermined investor protection and reduced competitiveness of 
+American capital markets, which is the whole mission of the 
+SEC.
+    There are many examples, back mergers that took 450 days to 
+come together, SEC Enforcement Division's Climate Task Force, 
+its extensive sweeps on cybersecurity violations in more than 
+25 firms with--just throwing a wide net without any real 
+detail.
+    You know, all of this ESG ideology, it is wonderful but, 
+really, what's next? What foods--what companies that make the 
+most healthy foods that are best for the American people, the 
+safer cars, that is where the investment companies should be 
+directing funding. I mean, what is really the difference?
+    I mean, if a car is less safe or more safe in the view of 
+the SEC--of course, they should be the judge here as they 
+attempt to be directing the fiduciary responsibilities of 
+investment firms for--for investments. It is outrageous.
+    What about baseball? Do not invest in hockey because hockey 
+is too violent. What we are talking about here are things that 
+are way out of the realm of the SEC. It seems that they somehow 
+feel that burdening industry creates a safeguard to investors.
+    I spent enough time in business to know that is the 
+furthest thing you want to do to--for innovation, for lowering 
+costs, for deliveries, for all the things that the consumer 
+demands in a competitive marketplace. Then, again, when you do 
+not respect the competitive capitalism, you just think that 
+these burdens have no bearing whatsoever, and yes, they do. 
+They drive a lot of business to China, and they drive a lot of 
+business elsewhere in the world who are allowed to be more 
+competitive under the realm of Gary Gensler's SEC.
+    Mr. Vollmer, how should the division of enforcement measure 
+its effectiveness? It seems Chair Gensler touts record fines, 
+the number of enforcement actions.
+    Do you believe there is perhaps a more balanced metric to 
+use?
+    Mr. Vollmer. I think they need to get away from those 
+measurements to a very large extent, and I think they need--the 
+agency as a whole can achieve the goal of greater compliance by 
+a variety of other mechanisms rather than enforcement. Right 
+now enforcement measures itself by the number of cases, the 
+amount of fines, the amount of disgorgement.
+    They really ought to be measuring the number of--the 
+increase in compliance, which, of course, is extremely 
+difficult to measure, but that ought to be the attitude at the 
+commission overall.
+    Mr. Meuser. Absolutely. Mr. Eckert, I am going to ask you 
+this. In the remarks of SEC Commissioner Peirce at The SEC 
+Speaks last month, she stated that market participants want to 
+have a conversation with their regulators, but do not and 
+cannot because of fear of enforcement.
+    What do you think about that environment?
+    Mr. Eckert. Well, I think, to the extent that fear is 
+widespread and you certainly can observe it from time to time, 
+which is one of the reasons why firms act through trade 
+associations, it goes to the heart of why we have 
+administrative agencies.
+    We want them to develop expertise. We want them to 
+understand our merging and current market practices, new 
+products, trading strategies. We want them to be able to weigh 
+in with their expertise to help guide that which needs to be 
+fostered and to stop that which needs to end.
+    Mr. Meuser. Okay. Thank you. I am out of time, Madam Chair. 
+I yield back. Thank you.
+    Chairwoman Wagner. The gentleman yields back. The chair now 
+recognizes the gentleman from Illinois, Mr. Casten, for 5 
+minutes.
+    Mr. Casten. Thank you, Madam Chair. Thanks to all for being 
+here.
+    I find this hearing sort of intellectually fascinating 
+because it is the crux of what almost all of our conversations 
+about the SEC boil down to. Is the role of the SEC to provide 
+democratic access and robust capital markets, or is the role of 
+the SEC to protect investors? There is a tension there and if 
+you push too hard in one direction, it compromises the other, 
+and vice versa.
+    I personally tend to come down on the side of investor 
+protection just because there has always been money in being on 
+the right end of an information asymmetry in markets, and the 
+SEC is the sole entity that can enforce that, but I think it is 
+a healthy debate.
+    I want to frame that debate a little bit for all of you 
+just with a hypothetical if you will allow me. You all seem 
+like fairly sophisticated folks.
+    I want you to imagine that your investment advisor comes to 
+you and says, ``I have got a new company that just went public, 
+and I am suggesting you invest in it. Before you make the 
+decision, I want to let you know that they went public with a 
+not very well-known auditor, and that auditor has achieved poor 
+ratings from the Public Company Accounting Oversight Board 
+(PCAOB) in the last 2 years of reportings. The PCAOB got a 
+little nervous about them and did a random sample and found 
+material deficiencies in every audit they sampled. They found 
+they relied on management to State revenues. They never checked 
+it. They did not test the various income declarations. They did 
+not test anything about fair asset valuation.''
+    If that is all you know about the company, are any of you 
+willing to do more diligence to do the investment, check the 
+financials? Do you think that is a good place to put your 
+retirement income? Anybody?
+    Mr. Stark. I would say no. I would say----
+    Mr. Casten. Well, I do not mean to be cute, but I am saying 
+that because--so you tell that to your advisor, and your 
+advisor says, ``Okay, but there is something else I should tell 
+you. The majority shareholder in this company has an equity 
+kicker based on short-term stock prices, and they have been 
+convicted in court of financial fraud.''
+    Does that make you feel more comfortable about the 
+investment, or are you walking away at that point? It is not a 
+complicated question. I am not trying to gotcha. I am just--I 
+ask that because I just described Trump Media. All right? BF 
+Borgers, who has now been found--who has been kicked off, and 
+PCAOB did all that.
+    The fact that rich, unethical people can corrupt Members of 
+Congress means that question is going to be political. It is 
+noteworthy that, on this committee, the oversight arm of the 
+Financial Services Committee is not investigating Trump Media, 
+is not investigating Donald Trump. I do not expect they would. 
+That is a political question.
+    It is why we need the SEC to be robust and investor-focused 
+because, as long as rich, unethical people have a way to 
+influence the legislative branch, there is going to be a lot 
+more power held by rich, unethical people in this society than 
+by mom-and-pop investors who want access to those markets.
+    All of that brings me to crypto, Mr. Stark. The--you 
+mentioned in your testimony that crypto has evolved into a 
+killer app for criminals. I do not think you said it has 
+evolved into a killer app for investors.
+    I have some similar concerns, especially with respect to 
+Tether and some of the reports that--as a stablecoin, it is 
+helping to fund Russia's war machine. The overwhelming majority 
+of the crypto funding that Hamas has used has been through 
+Tether and the TRON network.
+    I wonder if you would comment on the--how you would suggest 
+to address Tether and then specifically how we should think 
+about anti-money-laundering provisions and mixers in any 
+stablecoin legislation.
+    Mr. Stark. I think you raise a great point about Tether, 
+and you talk about it in the context of audits. You mention how 
+important audits are when it comes to any sort of investment. 
+When you asked the question, would you ever invest in a company 
+that was being audited by an auditor I had never heard of or 
+was somehow not a great auditing firm, of course, I would not.
+    That is exponentially true for Tether. Tether claims to 
+have some sort of audit but is, essentially, a satellite 
+snapshot of the days--of its events. What is so hard about 
+auditing Tether that they cannot--and this is a critical part 
+of every single crypto investment. They have been saying for 
+years we are going to get an audit, but they have not.
+    What would be so hard? Any of us on this panel could 
+conduct this audit. You are just going to look and see where 
+the Tethers are actually backed by real U.S. securities of some 
+sort.
+    Mr. Casten. I am almost out of time, but just want to flag 
+myself and Mr. Sherman, Mr. Foster, Mr. Cleaver for introducing 
+a bill this week specifically to clamp down on mixers, and to 
+say that, until we have studied and have a good audit trail, 
+the presumption should be that these are money laundering 
+channels. Let us go through, get that cleaned up and fixed and 
+hope to get other support to bring it forward.
+    Mr. Stark. Absolutely.
+    Mr. Casten. Thank you. I yield back.
+    Chairwoman Wagner. The gentleman's time has expired.
+    The chair now recognizes the gentleman from Wisconsin, Mr. 
+Steil, for 5 minutes.
+    Mr. Steil. Thank you, Madam Chair.
+    I feel like some of my colleagues might feel like we are in 
+the Financial Digital Assets Subcommittee, not the Capital 
+Markets Subcommittee. Let us dive in because I am really 
+concerned about what the Securities and Exchange Commission has 
+been doing.
+    Mr. Morgan, in your testimony, you wrote about how the 
+SEC's regulation-by-enforcement approach hurts entrepreneurs, 
+sales professionals, and, in particular, their customers and 
+retail investors; completely agree with you. I want to dive in, 
+if I can, specifically as you wrote about forum shopping.
+    So the SEC, as you note, has this ability to go and choose 
+a forum that is favorable to them in the process at the 
+detriment of often retail investors or salespeople. Can you 
+talk about, kind of, the uncertainty that creates and whether 
+or not Congress should be looking at adjusting the rules of the 
+road in that regard?
+    Mr. Morgan. Sure. Great question. So the SEC can forum shop 
+in more than one way. It can choose geographically where to 
+file a suit. It can forum shop temporally over time.
+    In the case of my client, Eric, that is what happened. The 
+SEC lost in the D.C. Circuit Court of Appeals, but then the SEC 
+felt unconstrained decades later to bring a case in Los 
+Angeles.
+    Mr. Steil. So does this mean that the other side has an 
+unfair----
+    Mr. Morgan. It is unfair.
+    Mr. Steil [continuing]. position?
+    Mr. Morgan. Not only is it unfair, it harms investors; it 
+harms professionals. They do not know--they have to live with 
+decades of uncertainty just waiting for the SEC to bring 
+another case in a different jurisdiction.
+    Mr. Steil. Let me jump over, if I can--thank you very much. 
+If I can jump over to you, Mr. Vollmer.
+    Talking about, kind of, fairness, the SEC's administrative 
+courts, do the administrative courts undermine the public's 
+trust in the Securities and Exchange Commission, in particular, 
+as it relates to their enforcement actions?
+    Mr. Vollmer. Oh, I think significantly, to the extent 
+people understand the differences in process between the 
+Federal courts and APs, yes.
+    Mr. Steil. What should Congress do to strengthen that, 
+confidence in it?
+    Mr. Vollmer. I think Congress ought to eliminate the use of 
+administrative proceedings and require all enforcement cases to 
+be brought in Federal court. That is my preferred outcome and 
+second best would be a removal option for the defendants that 
+would be unqualified and unreviewable. So a defendant can just 
+move an administrative case to Federal court.
+    Mr. Steil. Thank you. Let me come back to you, Mr. Morgan 
+because you noted you do some pro bono work.
+    What type of clients would require pro bono work from you, 
+the largest companies in the world, or is it maybe somebody 
+else?
+    Mr. Morgan. The vast majority of people facing the SEC 
+Enforcement Division are ordinary people, and those are the 
+people who need pro bono representation. Often, as in the case 
+in our clients, as I talked about today, they are not accused 
+of fraud. They are not accused of harming investors. They are 
+caught up in the SEC machinery for having violated things on--
+--
+    Mr. Steil [continuing]. this somebody maybe is an 
+entrepreneur, a sales professional, would that be a description 
+of somebody that might require your pro bono expertise.
+    Mr. Morgan. Yes.
+    Mr. Steil. Not JPMorgan or Goldman Sachs or somebody with a 
+massive legal operation inside the company. Is that a fair 
+description?
+    Mr. Morgan. It is an exact description of our clients, yes.
+    Mr. Steil. Okay. So one of those clients comes in, the 
+Securities and Exchange Commission, what kind of resources do 
+they have and an ability to bring to bear in that case?
+    Mr. Morgan. Well, it is a nearly infinite number of 
+resources. They can add staff attorneys. They have got 
+professional economists and accountants, all sort of--who can 
+act in, sort of, an expert capacity.
+    Mr. Steil. Let me go back to forum shopping. Say the 
+Securities and Exchange Commission then engages in a form of 
+forum shopping. What does that do to the defendant?
+    Mr. Morgan. Well, it is terrifying. You think an issue of 
+law is already settled; it is not. So you go about your life 
+thinking you are obeying the law and the SEC takes a contrary 
+position.
+    Mr. Steil. If you were not doing this pro bono, what would 
+the legal fees look like for one of your defendants?
+    Mr. Morgan. Just to get through an investigation, before 
+you step foot in court, hundreds of thousands of dollars, if 
+not millions.
+    Mr. Steil. So what does that--let us assume your pro bono 
+services are not available. Defendant comes in.
+    What would the likely--what would the likely advice of 
+legal counsel be to that defendant? Would it be to settle the 
+case with the Securities and Exchange Commission, or would it 
+be to spend hundreds of thousands of dollars just to get 
+through phase one?
+    Mr. Morgan. Settle, absolutely.
+    Mr. Steil. Would you agree with that? I see you nodding 
+maybe, Mr. Eckert.
+    Mr. Eckert. Absolutely.
+    Mr. Steil. Would that be in line with you, Mr. Vollmer, and 
+so is it fair to say that the SEC brings overwhelming power to 
+bear on some of these--we see settlements through this? We see 
+enforcement. We see legislation being made, in effect--right?--
+through the SEC through enforcement actions, and we do not have 
+these court cases going all the way through, and they are at--
+they are not even all the way out in a full court.
+    Mr. Vollmer. It is certainly true for individuals, as Mr. 
+Morgan was saying. They have overwhelming power and pressure 
+even on the JPMorgans and the Goldman Sachs of the world.
+    Mr. Steil. Thank you all for being here. Madam Chair, I 
+yield back.
+    Chairwoman Wagner. The gentleman yields back.
+    The chair now recognizes the gentleman from North Carolina, 
+Mr. Nickel, for 5 minutes.
+    Mr. Nickel. Thanks so much to our witnesses for being here 
+for this very timely hearing.
+    We are watching the SEC's regulation by enforcement play 
+out in real time. After offering crypto on their platform for 6 
+years, Robinhood was just served a Wells notice, meaning they 
+should expect a SEC enforcement action very soon. 
+Unfortunately, that just seems to be the cost of doing business 
+for a U.S.-based crypto company right now.
+    Robinhood, for example, has publicly stated that it has 
+heeded the Chairman's call to come in and register, but to no 
+avail. They have gone out of their way to delist products on 
+their platform just to play it safe. Other countries view this 
+hostile environment as really an opportunity to eat our lunch, 
+and we see U.S. firms packing up their laptops and heading 
+overseas.
+    The United States needs to remain the global financial 
+leader, and we need a SEC willing to protect consumers without 
+discouraging innovation and being overly punitive. Chair 
+Gensler maintains that there is clarity on what is and is not a 
+security, but it appears that the only way to find out is to 
+endure an enforcement action.
+    On ``Squawk Box'' this morning, Gensler said that many 
+crypto tokens are securities but refused to provide any 
+specifics. That certainly is not clarity. We need clear rules 
+of the road for the digital assets industry, and I am 
+scratching my head about what they really are right now.
+    Mr. Vollmer, first question to you. What more can we ask of 
+Robinhood to do other than pack its bags and head overseas?
+    Mr. Vollmer. They might yet be successful in talking the 
+staff out of the case, although that is extremely unlikely. So 
+the real solution here is what you have already talked about.
+    The difficulty is that the SEC preempted this entire area 
+for regulation on--and I thought I was going to get through 
+this whole hearing without talking about crypto, but apparently 
+not. With a pretty vague theory about its regulatory 
+jurisdiction, and one I do not entirely agree with. So your 
+solution is the right one.
+    Congress needs to just draft some authority. It does not 
+have to be for the SEC, but to regulate digital currencies in 
+the way Congress thinks is the right policy. That would help 
+the Robinhoods of this world, too.
+    Mr. Nickel. Whether you love crypto or you hate it, as 
+Democrats, we should want regulation. That is what we are 
+talking about, regulating an industry.
+    As the former SEC deputy general counsel, do you think--
+specifically back to crypto--that the SEC is currently 
+providing regulatory clarity for the digital assets industry.
+    Mr. Vollmer. Oh, no, I do not think so at all. I think 
+there are lots of crypto assets that do fall within the 
+standard, what is called the Howey Test, to be securities, but 
+I think there are large groups of crypto assets that do not. 
+Deep thought needs to be given to what does the country want to 
+do about crypto assets, and do they want them to be regulated 
+and, if so, in what way?
+    Right now we are applying this blunt instrument of the 
+securities disclosure rules and the securities regulatory 
+system to this novel thing, which might have benefit and it 
+might not, but we do not need the SEC to just preempt the field 
+with its assertions of jurisdiction.
+    Mr. Nickel. So, being productive, trying to figure out a 
+good path forward here, what specific changes, Mr. Vollmer, 
+would you suggest to the SEC's enforcement strategies to foster 
+a healthier balance between carrot and stick?
+    Mr. Vollmer. I think there needs to be more effort to 
+achieve compliance in less costly ways and in less--in ways 
+that do not cause as much terror.
+    So I think Mr. Morgan's two examples are really useful for 
+everybody to think about. Those are not cases that required 
+enforcement actions against the two individuals. Even if the 
+enforcement staff believed they had committed some wrongs or 
+misconduct of some sort, there are probably layers or levels of 
+ways they could have achieved a more--a juster, fairer outcome 
+that is short of an enforcement proceeding.
+    Mr. Nickel. Thanks so much. Madam Chair, I yield back.
+    Chairwoman Wagner. The gentleman yields back.
+    The chair now recognizes the gentleman from Massachusetts, 
+Mr. Lynch, for 5 minutes.
+    Mr. Lynch. Thank you, Madam Chair.
+    Mr. John Reed Stark, I am going to refer to a document that 
+was submitted by the ranking member a little earlier. It is an 
+article by--in Politico Pro, dated last Friday, so May 3. The 
+title is ``The Law is Catching Up. Gensler's SEC Racks Up Legal 
+Wins Against Crypto.''
+    So the article goes on to say that a string of legal 
+victories by the Securities and Exchange Commission has jolted 
+some of crypto's biggest players and shaken the industry as it 
+strives for greater credibility in Washington. Judges have 
+recently rebuked claims that the SEC lacks authority to police 
+the market.
+    Let us talk about the SEC authority. Explain or amplify the 
+thinking behind the SEC's claim of jurisdiction in this case 
+with respect to these securities.
+    Mr. Stark. Thank you, Congressman.
+    Mr. Lynch. Tokenized securities, but securities 
+nonetheless.
+    Mr. Stark. Agreed. Never in the history of the SEC has 
+there been such an incredible and extraordinary use of various 
+channels of communication to tell the world that these tokens 
+are securities. Let us go through them.
+    There is all sorts of regulatory pronouncements. There are 
+now dozens and dozens, even close to 200 cases--and you can say 
+some of those are settled.
+    Mr. Lynch. Yes. I do not want to interrupt you, but each 
+and every one of those decisions lays out a roadmap. When 
+people say they want certainty, if I was counsel for any of 
+these firms, I would go through those 200 cases and find out 
+where the--where the pitfalls are, where the land mines are, 
+and I would avoid those. Please continue.
+    Mr. Stark. Absolutely. It was Thurgood Marshall who stated 
+in the case of Reves, a Supreme Court case, that Congress 
+painted with a broad-brush; it recognized the virtually 
+limitless scope of human ingenuity, especially in the creation 
+of countless and variable schemes devised by those who seek the 
+use of the money of others on the promise of profits. The 
+securities laws were never written to cabin the scope. That was 
+another expression that Justice Marshall used, and this case 
+was long ago.
+    I think that--I find it amazing that attorneys will sit 
+back in this situation and look at all these cases and still 
+say, ``Let us move forward with this.'' I can appreciate that 
+Robinhood is a very different kind of entity than a lot of 
+other entities because Robinhood is a regulated entity and 
+subjected to audit examination inspection; but when you are 
+talking about the securities and you read these cases over and 
+over again and you have listened to the SEC enforcement staff 
+and you have listened during the Wells sessions, it seems as 
+though the SEC has given everyone the clearest opportunity--and 
+I think it was Chair Gensler who said, not liking the message 
+is not the same as not receiving it.
+    Mr. Lynch. Right. It just seems that this whole argument 
+is--that crypto should have--crypto securities should have a 
+whole different set of rules is absurd. I am happy to see that 
+judges in many different jurisdictions have come down similarly 
+on this and have restated the Howey Test and are holding fast 
+to this idea that the SEC should, in fact, protect the 
+investors.
+    Would it not be--look, if--let us just say we accepted 
+their argument, the crypto argument that crypto securities are 
+different, and it should have a whole different regime; they 
+should be able to escape any prior legislation that addressed 
+securities. Would the traditional securities industry not just 
+shift over, tokenize their securities, and then be able to 
+avoid all of that legislation as well?
+    Mr. Stark. Absolutely, and that is what the crypto industry 
+tried to do. They started with initial coin offerings. The SEC 
+sued and said those are not securities. Then they moved on to 
+simple agreements for future tokens, SAFTs. The SEC sued; the 
+courts found they were securities. Then they went on to staking 
+products. The SEC sued; courts found they were securities. Same 
+thing with lending products, BlockFi and Celsius. The SEC sued. 
+They found they were securities.
+    They keep wrapping these up in some sort of new kind of 
+paper, but it is really commonsensical, Congressman. When you 
+look at these, people are investing on the efforts of others. 
+Unless you want to repeal the 1933 Act and the 1934 Act and the 
+1940 Act, there is no other choice but for the SEC to act.
+    Mr. Lynch. Thank you, Madam Chair. I yield back.
+    Chairwoman Wagner. The gentleman yields back.
+    The chair now recognizes the gentleman from Iowa, Mr. Nunn, 
+for 5 minutes.
+    Mr. Nunn. Thank you, Madam Chair, and thank you for our 
+witnesses for joining us here today.
+    Like many other members on this committee, even on both 
+sides, we are seeing that unelected bureaucrats of the SEC are 
+almost every day finding new ways to make life a lot harder for 
+my constituents back in Iowa. Bureaucrats of the SEC sit in 
+Washington, DC, and they make decisions that have a direct 
+impact both at Main Street and my folks back home, my consumers 
+and, ultimately, American families.
+    Never before has a SEC Chairman been so well-known, in 
+fact, outside of Washington, DC. That is not something to be 
+encouraged by. It is something that has a chilling impact. When 
+the Director Grewal noted that the SEC would recommend 
+aggressive use of enforcement tools, we would never have 
+guessed that it would go so far.
+    In addition to the amount of rulemaking that the agency at 
+the SEC continues to undertake, the fear of SEC enforcement and 
+the regime forces companies to hire additional full-time 
+equivalent (FTE) employees. It is something I hear about every 
+day in my office. Whether it is new attorneys needed for 
+compliance, whether it is audit officers that they are paying, 
+or whether it is an outside compliance agency, these are costs 
+that have a real impact.
+    This disruption is made only worse when the SEC opts to use 
+enforcement over rulemaking as a policy tool; something that is 
+only stick and no buy-in with a good carrot. I understand the 
+support needed for strong enforcement for bad actors, but 
+treating everybody as a bad actor is no way to do business and 
+certainly not one that should come out of Washington.
+    I would like to get started with Mr. Morgan. Let us talk 
+about government regulation by enforcement. Many, including 
+past and current SEC Commissioners, have highlighted what I 
+have just noted, that the practice of regulation by enforcement 
+is chilling.
+    Commissioner Hester Peirce stated that the SEC should avoid 
+regulation by enforcement to be respectful to the due process 
+of rights of the firms that we regulated, and I would say down 
+to Main Street businesses.
+    Mr. Morgan, would you please elaborate on the negative 
+consequences when unelected bureaucrats eliminate the 
+stakeholders input in this process?
+    Mr. Morgan. Happy to. So one immediate impact is we do not 
+know what the law is. So long as the SEC is free to set its 
+policy on a case-by-case basis, they can suffer an adverse 
+ruling in the D.C. circuit, for example, and yet, come after 
+your constituents in Iowa for the exact same conduct a year 
+later, 5 years later, 20 years later.
+    What that does is it discourages people from taking any 
+risk in the capital markets, and that burden and that 
+disincentive falls predominantly on people who are not 
+traditionally part of the capital markets. So people are just 
+going to stay away because they fear getting hammered by the 
+SEC and being destroyed financially and professionally.
+    Mr. Nunn. So the negative consequence here is that, not 
+only are they trying to adhere the law, they are trying to 
+guess as to what the law might be in the future and taking on a 
+large financial burden.
+    Does that have a follow-on impact to the consumer when more 
+money is being diverted from your mainstay business to trying 
+to avoid future unforeseen regulation?
+    Mr. Morgan. Yes. I think the main negative impact there is 
+that we just will not see the innovation. It just will not 
+occur. People will not take the risk to introduce a financial 
+product. People will not try to raise money for small 
+businesses because they fear falling afoul of the SEC. Even if 
+they are not accused of fraud or investor harm, the 
+consequences are devastating.
+    Mr. Nunn. Thank you, Mr. Morgan.
+    Mr. Eckert, I would like to talk a little bit now on the 
+innovation in equities. Specifically, the SEC plays a vital 
+role in protecting investors, especially as new products 
+emerge. That is something we want to see.
+    However, many of us know that the SEC has also taken an 
+extreme evidence that was recently sanctioned by a Federal 
+judge saying that the SEC regulator's conduct toward a 
+blockchain company constitutes a gross abuse of power. The 
+direct result of what Mr. Morgan has just highlighted as the 
+DEBT Box ultimately paid the final price of going out of 
+business because of SEC overregulation in this area and 
+kneecapping the American economy.
+    You would think that having lawyers called out by a Federal 
+judge as being grossly incompetent would force them to change 
+their action. In fact, despite significant legal setbacks in 
+the digital asset space, the agency increased its digital asset 
+related enforcement sanctions by 50 percent last year alone.
+    I would like to submit this article in rejection to what 
+some of my colleagues have highlighted that submits how these 
+losses are piling up and the SEC's record is increasing despite 
+this. Mr. Morgan----
+    Chairwoman Wagner. Without objection.
+
+    [The information referred to can be found in the appendix.]
+
+    Mr. Nunn. Thank you, Madam Chair.
+    Has the SEC regulation enforcement created a hostile 
+environment for capital formation in America and put us at a 
+disadvantage?
+    Mr. Morgan. I think that was a question for me.
+    Mr. Nunn. Yes.
+    Mr. Morgan. Yes, it has. I think we see the evidence of 
+that by the number of people who would like to be involved with 
+our fabulous capital markets but who fear the negative 
+consequences from the SEC's regulation by enforcement policy.
+    Mr. Nunn. Mr. Eckert, I will ask this. How has this chilled 
+the innovation coming out of our areas?
+    Mr. Eckert. Again, as Mr. Morgan said, you see new products 
+not coming to market where there is uncertainty. In the past, 
+the SEC has been much more vigorous and willing to do things 
+like entertain no-action letters that give comfort to new 
+entrants than they are today where they sort of sit back and 
+wait.
+    Mr. Nunn. Thank you, Madam Chair. I yield the remainder of 
+my time.
+    Chairwoman Wagner. The gentleman's time has expired and it 
+looks like we have no more members left.
+    I want to thank our witnesses for their testimony today. It 
+has been a good dialog and a good back-and-forth.
+    Without objection, all Members will have 5 legislative days 
+within which to submit additional written questions for our 
+witnesses to the chair, which will be forwarded to the 
+witnesses for their swift response. I ask you to respond as 
+promptly as you are able.
+    This hearing is now adjourned.
+
+    [Whereupon, at 11:49 a.m., the subcommittee was adjourned.]
+
+
+                            A P P E N D I X
+
+
+                              May 7, 2024
+
+[GRAPHIC(S) NOT AVAILABLE IN TIFF FORMAT] 
+
+
+                                 [all] 
